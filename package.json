@@ -1,6 +1,23 @@
 {
- "name":"nexora-store","version":"2.0.0","private":true,"type":"module",
- "scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},
- "dependencies":{"@vitejs/plugin-react":"latest","vite":"latest","react":"latest","react-dom":"latest","react-router-dom":"latest","lucide-react":"latest"},
- "devDependencies":{}
+ "name": "nexora-store",
+ "version": "2.0.0",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview",
+  "catalog": "node scripts/export-catalog.mjs",
+  "server": "cd server && go run .",
+  "test:server": "cd server && go test ./..."
+ },
+ "dependencies": {
+  "@vitejs/plugin-react": "latest",
+  "vite": "latest",
+  "react": "latest",
+  "react-dom": "latest",
+  "react-router-dom": "latest",
+  "lucide-react": "latest"
+ },
+ "devDependencies": {}
 }

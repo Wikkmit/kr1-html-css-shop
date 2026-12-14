@@ -1,8 +1,10 @@
 import React from 'react';
 import {ArrowUpRight, ShieldCheck, Truck, Headphones, Cpu, HeartHandshake} from 'lucide-react';
 import {Link} from 'react-router-dom';
+import {usePageTitle} from '../a11y';
 
 export default function About(){
+  usePageTitle('О нас');
   return <section className="section about-page">
     <div className="eyebrow dark">ЗНАКОМЬТЕСЬ С NEXORA</div>
     <h1 className="page-title">Технологии для <em>ваших идей.</em></h1>
@@ -15,7 +17,7 @@ export default function About(){
         <p>Со временем увлечение переросло в полноценный магазин. Мы собрали ассортимент компьютеров, ноутбуков, комплектующих и периферии, чтобы в одном месте можно было найти всё необходимое для работы, учёбы, игр и собственных проектов.</p>
         <p>Сегодня для нас важно не просто предложить товар, а помочь сделать удачный выбор. Поэтому мы уделяем внимание характеристикам, совместимости компонентов, качеству обслуживания и поддержке после покупки.</p>
       </div>
-      <div className="about-story-visual"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=85" alt="Рабочее место разработчика: настольный компьютер и монитор на столе, используемые для программирования и работы с цифровыми технологиями."/><span>NEXORA / TECHNOLOGY & PEOPLE</span></div>
+      <div className="about-story-visual"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=85" alt="Рабочее место: монитор и компьютер на столе"/><span>NEXORA / TECHNOLOGY & PEOPLE</span></div>
     </div>
     <div className="about-values">
       <div><Cpu/><h3>Разбираемся в технике</h3><p>Помогаем ориентироваться в характеристиках и подбирать устройства под реальные задачи.</p></div>

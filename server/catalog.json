@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "NEXORA Core X7",
+    "price": 189990,
+    "oldPrice": 209990
+  },
+  {
+    "id": 2,
+    "name": "ASUS ROG Zephyrus G16",
+    "price": 229990,
+    "oldPrice": 249990
+  },
+  {
+    "id": 3,
+    "name": "GeForce RTX 4070",
+    "price": 84990,
+    "oldPrice": 0
+  },
+  {
+    "id": 4,
+    "name": "Keychron K8 Pro",
+    "price": 12990,
+    "oldPrice": 14990
+  },
+  {
+    "id": 5,
+    "name": "MacBook Pro 14",
+    "price": 199990,
+    "oldPrice": 0
+  },
+  {
+    "id": 6,
+    "name": "Logitech G Pro X Superlight",
+    "price": 11990,
+    "oldPrice": 0
+  },
+  {
+    "id": 7,
+    "name": "AMD Ryzen 7 7800X3D",
+    "price": 42990,
+    "oldPrice": 46990
+  },
+  {
+    "id": 8,
+    "name": "SteelSeries Arctis Nova 7",
+    "price": 17990,
+    "oldPrice": 0
+  }
+]
